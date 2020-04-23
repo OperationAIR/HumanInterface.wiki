@@ -1,7 +1,5 @@
 # Raspbian Image for Operation Air AIROne
 
-*21-04-2020 by Ingmar Jager*
-
 Based on `2020-02-13-raspbian-buster.img`
 
 See: 
