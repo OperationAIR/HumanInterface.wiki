@@ -162,5 +162,3 @@ Add to `[Seat:*]` section
 # don't sleep the screen
 xserver-command=X -s 0 dpms
 ```
-
-# Make readonly filesystem
