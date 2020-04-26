@@ -172,7 +172,7 @@ sudo apt install unclutter
 sudo vim /etc/xdg/lxsession/LXDE-pi/autostart
 
 # then add the following line:
-unclutter -idle 0
+unclutter -idle 5
 ```
 
 ## Disable bluetooth
