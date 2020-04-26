@@ -69,6 +69,8 @@ sudo reboot
 
 Set location and timezone, but check `use English language` and `US keyboard` checkboxes.
 
+In Network Options set hostname to `AIROne`
+
 Choose a new password (`opair2020`)
 
 ## Enable uart (serial) in raspi-config
@@ -161,4 +163,22 @@ Add to `[Seat:*]` section
 ```
 # don't sleep the screen
 xserver-command=X -s 0 dpms
+```
+
+## Hide mouse cursor when inactive
+
+```
+sudo apt install unclutter
+sudo vim /etc/xdg/lxsession/LXDE-pi/autostart
+
+# then add the following line:
+unclutter -idle 0
+```
+
+## Disable bluetooth
+
+In `/boot/config.txt` add
+
+```
+dtoverlay=disable-bt
 ```
