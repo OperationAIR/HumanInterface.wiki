@@ -177,6 +177,8 @@ unclutter -idle 5
 
 ## Disable bluetooth
 
+**NOTE: Don't disable bluetooth like this, It will also disable uart. So just turn it off in the gui. Same for wifi.**
+
 In `/boot/config.txt` add
 
 ```
